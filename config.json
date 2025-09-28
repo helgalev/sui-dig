@@ -1,0 +1,24 @@
+{
+  "contract": {
+    "package_id": "0xfc1922ae0f9021550924b4b353bb595ec3e78a72a4fe6da351dd9af376dd1614",
+    "module_name": "dig",
+    "function_name": "dig",
+    "shared_object_1": "0xedaa…d858",
+    "shared_object_2": "0x0000…0008",
+    "initial_shared_version_1": 613628106,
+    "initial_shared_version_2": 326168368
+  },
+  "operations": {
+    "total_operations": 10,
+    "max_workers": 3,
+    "delay_between_ops": 2.0
+  },
+  "network": {
+    "rpc_url": "https://fullnode.mainnet.sui.io:443"
+  },
+  "files": {
+    "wallet_file": "wallets.json",
+    "results_file": "dig_results.json",
+    "log_file": "sui_dig_operations.log"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "private_key": "suiprivkey...",
+    "address": "0x...",
+    "name": "Wallet 1"
+  },
+  {
+    "private_key": "suiprivkey...", 
+    "address": "0x...",
+    "name": "Wallet 2"
+  }
+]
