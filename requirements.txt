@@ -1,4 +1,5 @@
-sui-sdk>=0.1.1
+sui-sdk>=0.1.0
 asyncio
 typing-extensions
+
 
